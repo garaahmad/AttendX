@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73466108482",
+    "project_id": "attendx-14f21",
+    "storage_bucket": "attendx-14f21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73466108482:android:2092d5ca2a10058c1c6bdb",
+        "android_client_info": {
+          "package_name": "com.example.attendx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdWPRr4o9670zxWj-QAGSkyCnC-gtPI5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
